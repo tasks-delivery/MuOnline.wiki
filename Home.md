@@ -8,3 +8,7 @@ womu.tech@gmail.com
 
 **Test case managment system:**
 https://app.qase.io/project/WOMU
+Shared account
+
+Login - ordeh@mail.ru
+Password - 123456789
