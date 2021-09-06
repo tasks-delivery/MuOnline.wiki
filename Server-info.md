@@ -21,6 +21,8 @@ F7 - Turn on / Turn off
 * Gemstone
 * Jewel of Creation
 
+**##Castle Deep Event**
+Event should start 3 times each day, at 04.00, 12.00 and 20.00. In random place should be resp Zaikan boss.
 
 **## Reconnect system**
 If the user has lost the connection with the game, then within 30 seconds the system will try to reconnect the user.
