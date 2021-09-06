@@ -20,3 +20,16 @@ F7 - Turn on / Turn off
 * Jewel of Chaos
 * Gemstone
 * Jewel of Creation
+
+
+**## Reconnect system**
+If the user has lost the connection with the game, then within 30 seconds the system will try to reconnect the user.
+
+**## Party Bonus system**
+If the user leaves the game, but at the same time he was in the party, then upon returning he will be automatically restored to the party. However, if user offline more that 5 minutes this is rule should not be worked.
+
+Exp rate matrix:
+* 2 any characters = 110%
+* 3 any characters = 120%
+* 4 any characters = 130%
+* 5 any characters = 140%
