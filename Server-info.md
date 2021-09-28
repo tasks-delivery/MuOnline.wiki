@@ -3,6 +3,48 @@
 Zaikan | Location: Tarkan, Lorencia, Castle Deep event | Respawn Time: 6h | Drop: Loch's Feather, Chrest of Monarch
 Phoenix of Darkness | Location: Icarus | Respawn Time: 3 min | Drop: Weapons of Archangel +Skill
 
+The Skeleton King boss should appear every day at 21.30 in a random place in any of the maps listed below.
+Lorencia, Noria or Devias.
+
+Items drop list:
+
+Bone Blade
+Explosion Blade
+Solei Sceptor
+Sylph Wind Bow
+Grand Viper Staff
+Storm Blitz Stick
+Book of Lagle
+Venom Mist Helm
+Venom Mist Armor
+Venom Mist Pants
+Venom Mist Gloves
+Venom Mist Bots
+Dragon Knight Helm
+Dragon Knight Armor
+Dragon Knight Pants
+Dragon Knight Gloves
+Dragon Knight Bots
+Sylphid Ray Helm
+Sylphid Ray Armor
+Sylphid Ray Pants
+Sylphid Ray Gloves
+Sylphid Ray Bots
+Volcano Armor
+Volcano Pants
+Volcano Gloves
+Volcano Bots
+Sunlight Helm
+Sunlight Armor
+Sunlight Pants
+Sunlight Gloves
+Sunlight Bots
+Storm Blitz Helm
+Storm Blitz Armor
+Storm Blitz Pants
+Storm Blitz Gloves
+Storm Blitz Bots
+
 
 **## 3D Camera**
 
