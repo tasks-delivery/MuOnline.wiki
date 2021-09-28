@@ -46,10 +46,6 @@ Items drop list:
 `Storm Blitz Bots`
 
 
-**## 3D Camera**
-
-F7 - Turn on / Turn off 
-
 **## BC reward**
 
 * Bundled Jewel of Bless x10
