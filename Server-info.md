@@ -88,9 +88,9 @@ It is not possible make '/offattack' command without '/attack'.
 Skill matrix of all characters:
 
 Class       Skills
-DW          Evil Spirit, Inferno, Ice Storm
-DK          Twister Slash, Death Stab
-ELF         Five Shot
-DL          Birds, Fire Burst, Force
-MG          Lightning Storm, Skill of sword, Power Slash, Evil Spirit
-SUM         Red Storm, Chain Lightning
+* DW          Evil Spirit, Inferno, Ice Storm
+* DK          Twister Slash, Death Stab
+* ELF         Five Shot
+* DL          Birds, Fire Burst, Force
+* MG          Lightning Storm, Skill of sword, Power Slash, Evil Spirit
+* SUM         Red Storm, Chain Lightning
