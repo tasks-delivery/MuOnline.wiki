@@ -73,3 +73,24 @@ Exp rate matrix:
 * 3 any characters = 120%
 * 4 any characters = 130%
 * 5 any characters = 140%
+
+**Offattack**
+
+The following command should be implemented.
+
+/attack
+/offattack
+
+How it works. First of all your character should have special skills for auto attack, after that you need to make '/attack' command and character will cast skill automatically. If you want to cast skill automatically in offline mode you can make '/offattack' command and after that you can see reconnect progress bar, it meant that character play in offline mode, and you can close game client.
+
+It is not possible make '/offattack' command without '/attack'.
+
+Skill matrix of all characters:
+
+Class       Skills
+DW          Evil Spirit, Inferno, Ice Storm
+DK          Twister Slash, Death Stab
+ELF         Five Shot
+DL          Birds, Fire Burst, Force
+MG          Lightning Storm, Skill of sword, Power Slash, Evil Spirit
+SUM         Red Storm, Chain Lightning
