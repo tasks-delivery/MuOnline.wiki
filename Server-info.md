@@ -8,42 +8,42 @@ Lorencia, Noria or Devias.
 
 Items drop list:
 
-Bone Blade
-Explosion Blade
-Solei Sceptor
-Sylph Wind Bow
-Grand Viper Staff
-Storm Blitz Stick
-Book of Lagle
-Venom Mist Helm
-Venom Mist Armor
-Venom Mist Pants
-Venom Mist Gloves
-Venom Mist Bots
-Dragon Knight Helm
-Dragon Knight Armor
-Dragon Knight Pants
-Dragon Knight Gloves
-Dragon Knight Bots
-Sylphid Ray Helm
-Sylphid Ray Armor
-Sylphid Ray Pants
-Sylphid Ray Gloves
-Sylphid Ray Bots
-Volcano Armor
-Volcano Pants
-Volcano Gloves
-Volcano Bots
-Sunlight Helm
-Sunlight Armor
-Sunlight Pants
-Sunlight Gloves
-Sunlight Bots
-Storm Blitz Helm
-Storm Blitz Armor
-Storm Blitz Pants
-Storm Blitz Gloves
-Storm Blitz Bots
+`Bone Blade`
+`Explosion Blade`
+`Solei Sceptor`
+`Sylph Wind Bow`
+`Grand Viper Staff`
+`Storm Blitz Stick`
+`Book of Lagle`
+`Venom Mist Helm`
+`Venom Mist Armor`
+`Venom Mist Pants`
+`Venom Mist Gloves`
+`Venom Mist Bots`
+`Dragon Knight Helm`
+`Dragon Knight Armor`
+`Dragon Knight Pants`
+`Dragon Knight Gloves`
+`Dragon Knight Bots`
+`Sylphid Ray Helm`
+`Sylphid Ray Armor`
+`Sylphid Ray Pants`
+`Sylphid Ray Gloves`
+`Sylphid Ray Bots`
+`Volcano Armor`
+`Volcano Pants`
+`Volcano Gloves`
+`Volcano Bots`
+`Sunlight Helm`
+`Sunlight Armor`
+`Sunlight Pants`
+`Sunlight Gloves`
+`Sunlight Bots`
+`Storm Blitz Helm`
+`Storm Blitz Armor`
+`Storm Blitz Pants`
+`Storm Blitz Gloves`
+`Storm Blitz Bots`
 
 
 **## 3D Camera**
