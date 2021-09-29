@@ -12,3 +12,7 @@ Shared account
 
 Login - ordeh@mail.ru
 Password - 123456789
+
+Mail sender:
+womu.tech@gmail.com
+2610212qwertyuioP
