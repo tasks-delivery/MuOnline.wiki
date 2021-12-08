@@ -19,3 +19,12 @@ womu.tech@gmail.com
 
 **Trace mtrix:**
 https://docs.google.com/spreadsheets/d/1kl4qDMsWREUfA_BGqoQzOzHAREc0UJxMb7xURk1iCaI/edit#gid=0
+
+
+
+**Develop environment:**
+Client develop version:
+Link to develop front-end side: 93.84.82.170
+Link to develop back-end side: 93.84.82.170:8443
+
+Note: Run game client only via main.exe file.
