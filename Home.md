@@ -24,7 +24,7 @@ https://docs.google.com/spreadsheets/d/1kl4qDMsWREUfA_BGqoQzOzHAREc0UJxMb7xURk1i
 
 **Develop environment:**
 * Client develop version - https://drive.google.com/file/d/1rerf-bYnSmNx6DV83YryggViV2QXWtnc/view?usp=sharing
-* Link to develop front-end side - 93.84.82.170:3001
+* Link to develop front-end side - 93.84.82.170:3000
 * Link to develop back-end side - 93.84.82.170:8060
 
 Note: Run game client only via main.exe file.
